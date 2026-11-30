@@ -3,18 +3,18 @@
 # Super-Bit-Shader
 Super-Bit-Shader (SBS) is a GLSL Retroarch Pixel Index shader that allows you to color monochromatic games using a variety of palettes, it also provides color correction / interframe blending to not only the colorized palettes but a variety of handhelds as well. All coded and designed by hand!
 
-**Supported Colorized Consoles & Cores**
-* Game Boy / Super Game Boy / Game Boy Color (All GB Monochrome, Grayscale or BW Palettes)
-* Neo Geo Pocket / Neo Geo Pocket Color: (Beetle NeoPop / RACE)
+**Supported Colorized Handhelds**
+* Game Boy (All GB / GBC Cores With a BW Palette)
+* Neo Geo Pocket (Beetle NeoPop / RACE)
 * Pokémon Mini (PokeMini)
-* Wonderswan / Wonderswan Color (Beetle Cygne)
-* Virtual Boy (Beetle VB) / (Red-Viper 3DS)
+* Wonderswan (Beetle Cygne)
+* Virtual Boy (Beetle VB / Red-Viper 3DS)
 
-**Supported Color Correction / Interframe Blended Consoles**
-* Game Boy Color
-* Super Game Boy
-* Neo Geo Pocket Color
-* Wonderswan Crystal
+**Supported Color Correction / Interframe Blended Handhelds**
+* Super Game Boy (All Cores with SGB Mode)
+* Game Boy Color (All Cores with GBC Mode)
+* Neo Geo Pocket Color (All Cores that play NGPC)
+* Wonderswan Crystal (Beetle Cygne)
 
 ------------------------------------------------------------------------------------------------------------------
 **Colorization Screenshots**
@@ -112,6 +112,7 @@ All separate supporting shaders included with SBS are from RA's Online Updater u
 * "vba-color" by PokeFan531, Mangler & hunterk is Public Domain.
 * "bicubic" by Team XBMC is GNU General Public License.
 * "mixed-frames" shader by jdgleaver is GNU General Public License.
+* "pixel_aa" by fishku is Public Domain.
 ------------------------------------------------------------------------------------------------------------------
 **Extra Notes & Tips**
 ------------------------------------------------------------------------------------------------------------------

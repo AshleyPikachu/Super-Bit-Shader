@@ -16,6 +16,7 @@ Super-Bit-Shader (SBS) is a GLSL Retroarch Pixel Index shader that allows you to
 * Neo Geo Pocket Color (All Cores that play NGPC)
 * Wonderswan Crystal (Beetle Cygne)
 * Game Gear (All Cores with GG / SMS Mode)
+
 ------------------------------------------------------------------------------------------------------------------
 **Colorization Screenshots**
 ------------------------------------------------------------------------------------------------------------------

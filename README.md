@@ -51,6 +51,7 @@ Super-Bit-Shader (SBS) is a GLSL Retroarch Pixel Index shader that allows you to
 * PokeMini: Set the Palette: "Black & White".
 * Beetle VB: Set the Palette: "Black & White".
 * Beetle Cygne: Color Palette: "Grayscale", "Color Depth-Thousands (16-bit)". "60hz Mode off".
+* Game Gear: Optional motion blur can be done with Genesis Plus GX & hiding SMS border with SMS Plus GX.
 * Game Boy: See section below;
 
 ------------------------------------------------------------------------------------------------------------------
@@ -113,7 +114,6 @@ All separate supporting shaders included with SBS are from RA's Online Updater u
 * "vba-color" by PokeFan531, Mangler & hunterk is Public Domain.
 * "bicubic" by Team XBMC is GNU General Public License.
 * "mixed-frames" by jdgleaver is GNU General Public License.
-* "response-time" by Harlequin is GNU General Public License.
 * "mdapt" by Sp00kyFox does not list a specific license.
 * "gdapt" by Sp00kyFox does not list a specific license.
 

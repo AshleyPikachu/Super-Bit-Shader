@@ -1,7 +1,7 @@
 <div align="center"> <img width="376" height="263" alt="image" src="https://github.com/user-attachments/assets/d3f116f0-67a0-45ad-a0df-e1bbcfb7b919" /> <div align="left">
 
 # Super-Bit-Shader
-Super-Bit-Shader (SBS) is a GLSL Retroarch Pixel Index shader that allows you to color monochromatic games using a variety of palettes, it also provides color correction / interframe blending to not only the colorized palettes but a variety of handhelds as well. All coded and designed by hand!
+Super-Bit-Shader (SBS) is a GLSL Retroarch Pixel Index shader that allows you to color monochromatic games using a variety of palettes and color correct / interframe blend them aswell. All coded and designed by hand!
 
 **Supported Colorized Handhelds**
 * Game Boy (All GB / GBC Cores With a BW Palette)

@@ -109,7 +109,7 @@ Prerequisites
 ------------------------------------------------------------------------------------------------------------------
 **Licenses** - Check the GLSL files for full details
 ------------------------------------------------------------------------------------------------------------------
-All separate supporting shaders included with SBS are from RA's Online Updater unmodified and have their own separate full licenses in their files, this list the general idea for version 4.0.1.
+All separate supporting shaders included with SBS are from RA's Online Updater unmodified and have their own separate full licenses in their files, this list the general idea for version 4.0.2.
 
 * "Super-Bit-Shader" by Digiflower5 (AshleyPikachu) and hunterk is Public Domain.
 * "gba-color" by Pokefan531 and hunterk is Public Domain.

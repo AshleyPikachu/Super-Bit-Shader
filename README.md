@@ -18,6 +18,7 @@ Check the date on the release title to get the newest update information!
 * Neo Geo Pocket Color (All Cores that play NGPC)
 * Wonderswan Crystal (Beetle Cygne)
 * Game Gear (All Cores with GG / SMS Mode)
+* Sega Nomad (All Cores with Genesis / Mega Drive Mode)
 
 ------------------------------------------------------------------------------------------------------------------
 **Colorization Screenshots**

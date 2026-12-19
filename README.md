@@ -129,4 +129,4 @@ All separate supporting shaders included with SBS are from RA's Online Updater u
 * General Public License Terms can be found here: https://www.gnu.org/
 * SameBoy's System modes cannot be saved per game, so pairing it with Gamebatte is great.
 * "Super Game Boy.glslp" is just the mixed-frames interframe blending shader.
-* NGPC, GG & Nomad are not likely to be 100% accurate to actual hardware, but are close within reason approximation from community feedback due to a lack of actual hardware in my possession.
+* NGPC, GG & Nomad are a with in reason approximation to actual hardware from community feedback.
